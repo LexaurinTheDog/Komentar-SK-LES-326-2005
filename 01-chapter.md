@@ -332,6 +332,10 @@ Druhým oddielom druhého dielu zákona sa otvára samostatná materiálna úpra
 
 Odsek 2 rozvíja túto všeobecnú zásadu do šiestich konkrétnych regulatívov, ktoré musia byť zohľadnené pri každom využívaní lesného pozemku na iné účely. Písmeno a) kladie osobitný dôraz na ochranu ochranných lesov (§ 13) a lesov osobitného určenia (§ 14), teda kategórií lesa s prevažujúcimi mimoprodukčnými funkciami, kde je verejný záujem na zachovaní lesného porastu obzvlášť intenzívny. Zásada minimalizácie zásahu (písmeno b)) a zásada zachovania funkčnosti okolitého lesa (písmeno c)) predstavujú konkretizáciu proporcionality zásahu, ktorá sa následne premieta aj do posudzovacej právomoci orgánu štátnej správy lesného hospodárstva podľa § 8. Písmená d) až f) reagujú na technické aspekty realizácie zásahov do lesných pozemkov - povinnosť skrývky pôdneho substrátu pre jeho neskoršie hospodárne využitie, povinnosť rekultivácie po skončení iného využitia (čo je osobitne relevantné pri dočasnom vyňatí podľa § 7 ods. 1 písm. b)) a požiadavku na vhodné umiestnenie priesekov v lese tak, aby sa minimalizovalo riziko veternej kalamity, ktoré je v praxi jedným z najvýznamnejších rizikových faktorov pri fragmentácii lesných porastov líniovými stavbami.
 
+**Trvalé vyňatie pozemku a dobrá viera pri získaní rozhodnutia.** Najvyšší súd odlíšil postup pri výrube podľa právoplatného rozhodnutia o trvalom vyňatí pozemku od spôsobu, akým účastníci získali práva z tohto rozhodnutia. Zastavenie trestného stíhania súvisiaceho s výrubom podľa neho nedávalo odpoveď na otázku ich dobromyseľnosti pri nadobudnutí práv.
+
+*NS SR, rozsudok zo dňa 27. 7. 2016, [10Sžo/79/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=156325), ECLI:SK:NSSR:2016:1014201384.1.*
+
 ### § 6
 
 **Doslovné znenie:**

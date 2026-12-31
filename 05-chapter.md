@@ -387,6 +387,10 @@ Ustanovenie § 56 otvára dvanásty diel zákona a vymedzuje organizačnú štru
 
 Odsek 2 upravuje osobitný, autonómny režim výkonu štátnej správy vo vojenských lesoch - namiesto okresných úradov tu právomoc vykonáva priamo ministerstvo obrany, čo je logickým dôsledkom osobitného bezpečnostného režimu vojenských obvodov a území slúžiacich na zabezpečenie úloh obrany štátu, kde všeobecná civilná štátna správa spravidla nemá pôsobnosť. Zaujímavosťou je, že opravným prostriedkom proti rozhodnutiam ministerstva obrany v tejto oblasti nie je klasické odvolanie, ale rozklad, o ktorom rozhoduje priamo minister obrany Slovenskej republiky, čo zodpovedá všeobecnej právnej úprave rozkladu ako opravného prostriedku proti rozhodnutiam ústredných orgánov štátnej správy vydaným v prvom stupni. Odsek 2 tiež explicitne priznáva ministerstvu obrany kompetenciu udeľovať súhlas na dispozičné úkony s ostatným majetkom vo vlastníctve štátu podľa § 50a ods. 2, čím sa v oblasti vojenských lesov nahrádza štandardná kompetencia ministerstva pôdohospodárstva. Odsek 3 napokon doplnkovo stanovuje, že tie isté orgány vykonávajú štátnu správu aj v rozsahu upravenom inými osobitnými predpismi, čím zákon otvára priestor pre prípadné rozšírenie ich pôsobnosti mimo rámca samotného lesného zákona (napríklad v oblasti poľovníctva, ochrany prírody či iných súvisiacich odvetví, ak tak ustanovujú príslušné osobitné zákony).
 
+**Príslušnosť na preskúmanie právoplatného rozhodnutia.** Pri rozhodnutí Obvodného lesného úradu v Bratislave z 21. júna 2013 najvyšší súd odlíšil príslušnosť na vydanie pôvodného rozhodnutia od príslušnosti na jeho preskúmanie. Pri preskúmaní mimo odvolacieho konania potvrdil príslušnosť ministerstva s odkazom na ods. 1 písm. a) v spojení s § 65 ods. 1 správneho poriadku. Samostatne však skúmal aj dôvody zásahu do nadobudnutých práv.
+
+*NS SR, rozsudok zo dňa 27. 7. 2016, [10Sžo/79/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=156325), ECLI:SK:NSSR:2016:1014201384.1.*
+
 ### § 57
 
 **Doslovné znenie:**
